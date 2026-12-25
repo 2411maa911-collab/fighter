@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Fighter</title>
-<meta name="claude:search" content="A private launcher that runs an old iPhone game in the browser with an emulator. The person chooses their own game file once, then taps Play. Dark page with a red boxing glove icon. No game is included.">
+<meta name="claude:search" content="A private launcher that runs an old iPhone game in the browser with an emulator. The person chooses their own game file once, then taps Play. Dark page with the FaceFighter Ultimate icon. No game is included.">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#000000">
@@ -11,23 +11,25 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Fighter">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials">
-<link rel="icon" href="icon-192.png">
-<link rel="apple-touch-icon" href="icon-180.png">
-<link rel="stylesheet" href="style-c6e7e97a8c.css">
+<link rel="manifest" href="manifest.webmanifest?v=e96319e8b9" crossorigin="use-credentials">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=e96319e8b9">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta property="og:image" content="https://2411maa911-collab.github.io/fighter/icon-512.png?v=e96319e8b9">
+<meta property="og:image:alt" content="FaceFighter Ultimate">
+<link rel="stylesheet" href="style-be8484dd2e.css">
 </head>
 <body>
 <div id="stage"><canvas id="canvas" tabindex="-1"></canvas></div>
 <div id="touch"></div>
 
 <main id="home" class="screen">
-  <img class="logo" alt="" width="88" height="88" hidden>
+  <img class="logo" src="icon-512.png?v=e96319e8b9" alt="FaceFighter Ultimate" width="112" height="112">
   <section id="first" hidden>
     <h1>Choose the game file</h1>
     <p>It’s the IPA file. You only do this once.</p>
     <label class="main"><input id="ipa" type="file">Choose file</label>
     <p class="note">The file stays on this device. It isn’t uploaded.</p>
-    <p id="install" class="note" hidden>Choose it here first, so the Home Screen icon is the game’s own.</p>
+    <p id="install" class="note" hidden>To install, tap Share, then Add to Home Screen.</p>
   </section>
   <section id="ready" hidden>
     <button id="play" class="main" disabled>Loading…</button>
@@ -69,6 +71,6 @@
   <button id="again" class="main">Start again</button>
   <details><summary>Details</summary><button id="copylog">Copy details</button><pre id="log"></pre></details>
 </div>
-<script src="app-e2192bd9f2.js"></script>
+<script src="app-b2270f851d.js"></script>
 </body>
 </html>
