@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fighter</title>
+<meta name="claude:search" content="A private launcher that runs an old iPhone game in the browser with an emulator. The person chooses their own game file once, then taps Play. Dark page with a red boxing glove icon. No game is included.">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fighter">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style-c6e7e97a8c.css">
+</head>
+<body>
+<div id="stage"><canvas id="canvas" tabindex="-1"></canvas></div>
+<div id="touch"></div>
+
+<main id="home" class="screen">
+  <img class="logo" src="icon-192.png" alt="" width="88" height="88">
+  <section id="first" hidden>
+    <h1>Choose the game file</h1>
+    <p>It’s the IPA file. You only do this once.</p>
+    <label class="main"><input id="ipa" type="file">Choose file</label>
+    <p class="note">The file stays on this device. It isn’t uploaded.</p>
+    <p id="install" class="note" hidden>First tap Share, then Add to Home Screen, and open it from there. A file you choose here won’t carry over.</p>
+  </section>
+  <section id="ready" hidden>
+    <button id="play" class="main" disabled>Loading…</button>
+    <p id="last" class="note" hidden></p>
+    <details>
+      <summary>Options</summary>
+      <div class="options">
+        <button id="export">Save a copy of my progress</button>
+        <label><input id="import" type="file">Restore progress from a copy</label>
+        <button id="forget">Choose another game file</button>
+        <a href="licenses.html">Licenses</a>
+      </div>
+    </details>
+  </section>
+  <p id="status" class="note" role="status"></p>
+</main>
+
+<p id="unsaved" role="alert" hidden>Your progress isn’t being saved. Check the free space on this device.</p>
+
+<div id="keyboard" class="bar" hidden>
+  <input id="text" type="text" autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" placeholder="Tap here and type">
+  <button id="done">Done</button>
+</div>
+
+<div id="photo" class="screen cover" hidden>
+  <h1>Choose a photo</h1>
+  <label class="main"><input id="picture" type="file" accept="image/*">Choose photo</label>
+  <button id="nophoto">Cancel</button>
+</div>
+
+<div id="alert" class="screen veil" role="alertdialog" aria-labelledby="alert-title" aria-describedby="alert-text" hidden>
+  <div class="box"><h2 id="alert-title"></h2><p id="alert-text"></p><div id="alert-buttons"></div></div>
+</div>
+
+<div id="stopped" class="screen cover" hidden>
+  <h1>The game stopped</h1>
+  <p>Your saved progress is safe. An unfinished fight starts over.</p>
+  <button id="again" class="main">Start again</button>
+  <details><summary>Details</summary><button id="copylog">Copy details</button><pre id="log"></pre></details>
+</div>
+<script src="app-12999bf4c1.js"></script>
+</body>
+</html>
